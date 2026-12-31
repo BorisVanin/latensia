@@ -62,6 +62,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         // Otherwise SwiftUI limits the size of the window, and with it the green button.
         content.sizingOptions = []
         window.contentView = content
+        window.onSpace = { [weak model] in model?.toggle() }
         if !window.setFrameUsingName("statistics") { window.center() }
         window.setFrameAutosaveName("statistics")
         return window

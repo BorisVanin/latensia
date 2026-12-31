@@ -43,6 +43,8 @@ The Xcode project is generated from `project.yml` and not part of the repository
 4. Press **Start**. **Latency avg** shows the average so far.
 5. Press **Stop**. The list shows every frame, and **Save Report** writes it as a CSV file to Downloads.
 
+The **space bar** also starts and stops, for example when the Generator window fills your only screen. Enter the RTSP URL before you go to full screen.
+
 The generator stops by itself when a frame is displayed too late, and the status box shows the reason. Other apps that use the graphics processor can cause this: close them while measuring.
 
 ## Log

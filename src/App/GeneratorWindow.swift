@@ -7,7 +7,7 @@ import QuartzCore
 /// A standard macOS window, set up as Apple describes in "Managing your game window for Metal in
 /// macOS". The buttons and full screen are left to the system; this class only follows them.
 final class GeneratorWindowController: NSObject, NSWindowDelegate {
-    private(set) var window: NSWindow
+    private(set) var window: StandardWindow
     let view = GeneratorMetalView()
     private let model: GeneratorModel
     private var isClosed = false
@@ -21,7 +21,7 @@ final class GeneratorWindowController: NSObject, NSWindowDelegate {
         connect()
     }
 
-    private static func makeWindow() -> NSWindow {
+    private static func makeWindow() -> StandardWindow {
         let size = PictureSize.original.points ?? NSSize(width: 1280, height: 720)
         let window = StandardWindow.make(title: "Latensia – Generator", size: size,
                                          minSize: NSSize(width: 320, height: 180))
@@ -33,6 +33,7 @@ final class GeneratorWindowController: NSObject, NSWindowDelegate {
     private func connect() {
         window.contentView = view
         window.delegate = self
+        window.onSpace = { [weak model] in model?.toggle() }
         window.makeFirstResponder(view)
         isClosed = false
         windowChanged()
