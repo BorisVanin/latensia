@@ -115,6 +115,11 @@ final class GeneratorModel {
 
     // MARK: Start and stop
 
+    /// The space bar.
+    func toggle() {
+        if isRunning { stop() } else { start() }
+    }
+
     /// Starts from frame 1, together with the camera if its address was entered. Opens the generator window if it is closed or minimized, and starts as
     /// soon as it is there.
     func start() {

@@ -2,6 +2,6 @@
 // after the app's version.
 
 // Version
-MARKETING_VERSION = 0.1.0
+MARKETING_VERSION = 0.2.0
 // Build number
-CURRENT_PROJECT_VERSION = 28
+CURRENT_PROJECT_VERSION = 29
