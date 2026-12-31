@@ -1,0 +1,29 @@
+# Personal settings: copy .envrc-template to .envrc
+.envrc
+.env
+.claude/
+
+# XcodeGen generates this from project.yml
+*.xcodeproj/
+
+# Xcode
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# Build results, recordings and disk images
+build/
+dist/
+*.dmg
+
+# Measurements and logs
+reports/
+traces/
+*.log
+
+# Temporary files
+tmp/
+tmp-claude/
+
+# macOS
+.DS_Store

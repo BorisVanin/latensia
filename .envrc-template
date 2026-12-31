@@ -1,0 +1,16 @@
+# Settings for building and signing. Copy this file to .envrc, fill in the values, run `direnv allow`.
+# .envrc is ignored by git. Run `direnv allow` again after every change.
+
+# Your Apple Developer Team ID, 10 characters. See Membership details at https://developer.apple.com/account
+export DEVELOPMENT_TEAM=
+
+# Bundle identifier of the app: any unique name in reverse domain style.
+export PROJECT_IDENTIFIER=com.example.latensia
+
+# Only for `make dmg`: name of the keychain profile with your notarization credentials.
+# How to create it (notarytool store-credentials):
+# https://developer.apple.com/documentation/security/customizing-the-notarization-workflow
+export NOTARY_PROFILE=
+
+# on: the app writes a log to ~/Library/Logs/Latensia/latensia.log. Run `make` and build again after a change.
+export LATENSIA_LOG=off

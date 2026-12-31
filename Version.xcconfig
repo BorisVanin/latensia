@@ -1,0 +1,7 @@
+// The only place the version is written. The app takes it from here, and the .dmg is named
+// after the app's version.
+
+// Version
+MARKETING_VERSION = 0.1.0
+// Build number
+CURRENT_PROJECT_VERSION = 28
